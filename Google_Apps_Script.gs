@@ -118,7 +118,7 @@ function doPost(e) {
       return output({ok:true,counts:counts});
     }
     return output({ok:false,error:'Unknown action: '+action});
-  } catch (err) { return output({ok:false,error:String(err.message||err)},callback); }
+  } catch (err) { return output({ok:false,error:String(err.message||err)}); }
 }
 function login(username,password) {
   username = String(username||'').trim(); password = String(password||'');
