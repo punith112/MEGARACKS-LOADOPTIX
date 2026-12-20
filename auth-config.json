@@ -1,0 +1,12 @@
+{
+  "sessionHours": 8,
+  "users": [
+    {
+      "username": "admin",
+      "salt": "loadoptix-admin-v1",
+      "passwordHash": "3377f016ddd504c95232ef233f1f6d4f39891cfceb7607e0ead6743143151d1c",
+      "role": "admin",
+      "active": true
+    }
+  ]
+}

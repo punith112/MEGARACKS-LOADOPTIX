@@ -1,0 +1,4 @@
+START_HERE.txt
+*credentials*.json
+*.log
+.DS_Store
